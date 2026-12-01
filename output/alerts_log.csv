@@ -38,3 +38,4 @@ timestamp_utc,date,control,severity,message
 2026-11-28T03:25:44Z,2026-11-28,DATA_FEED,INFO,PRICE_STALE: WDP (EUR) fell back to last known price 19.3100
 2026-11-28T03:25:44Z,2026-11-28,DATA_FEED,INFO,PRICE_STALE: IEGE (EUR) fell back to last known price 99.2860
 2026-11-28T03:25:44Z,2026-11-28,DATA_FEED,INFO,PRICE_STALE: SGLD (EUR) fell back to last known price 303.2800
+2026-12-01T10:05:40Z,2026-12-01,NET_INCOME,WARN,"Projected 12M net income (ETF proxy TER basis) €298,488 vs. €300,000 target (direct bond ladder mandate yields €303,852/yr; residual USD cash €204,660 uninvested)."
