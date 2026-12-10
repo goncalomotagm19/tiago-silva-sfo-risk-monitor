@@ -6,18 +6,18 @@ Automated daily portfolio surveillance engine (**Deliverable 4 / Appendix C**) m
 
 ---
 
-## Live Portfolio Telemetry (`2026-12-09` · `LIVE_API_YFINANCE`)
+## Live Portfolio Telemetry (`2026-12-10` · `LIVE_API_YFINANCE`)
 
 | Metric | Demo Account (`1:10`) | Mandate Equivalent (`€10M`) | IPS Benchmark / Rule |
 | :--- | :---: | :---: | :--- |
-| **Net Asset Value (NAV)** | **€1,015,179.72** | **€10,151,797.17** | Initial: €1,000,000 / €10,000,000 (`+1.52%`) |
-| **High-Water Mark (HWM)** | €1,025,918.85 | €10,259,188.50 | Cash-flow adjusted peak |
-| **Peak-to-Trough Drawdown** | **`-1.05%`** | **`-1.05%`** | **Red Line Cap: −15.0%** (Headroom: `+13.95 pp`) |
+| **Net Asset Value (NAV)** | **€1,026,828.14** | **€10,268,281.40** | Initial: €1,000,000 / €10,000,000 (`+2.68%`) |
+| **High-Water Mark (HWM)** | €1,026,828.14 | €10,268,281.40 | Cash-flow adjusted peak |
+| **Peak-to-Trough Drawdown** | **`0.00%`** | **`0.00%`** | **Red Line Cap: −15.0%** (Headroom: `+15.00 pp`) |
 | **Cash Balances (Zero Margin)** | `EUR +€50,081.47` · `USD +$22,355.03` | `EUR +€500,815` · `USD +$223,550` | Status: **`PASS`** (Zero Leverage / Shorting) |
-| **FX Exposure (`EUR/USD = 1.0864`)** | `EUR/Gold 53.2%` · `USD 46.8%` | `EUR/Gold 53.2%` · `USD 46.8%` | Target: `54.3% EUR/Gold` / `45.7% USD` |
-| **EUR Liquidity Buffer (`IEGE`)** | €49,940.86 (`4.92%`) | €499,409 (`20.0 mos`) | Min: €500k (Alert ≤ €450k) · Next Sweep: `2027-01-01` |
-| **UCITS 5/10/40 & Sector Cap** | Max Issuer `O` (`2.21%`) | Max Sector `Energy Integrated` (`3.57%`) | Caps: `10%` Single Issuer · `15%` Equity Sector |
-| **Overall Governance Verdict** | **`PASS_WITH_NOTES`** | **`PASS_WITH_NOTES`** | Updated `2026-12-09T05:59:27Z` |
+| **FX Exposure (`EUR/USD = 1.0870`)** | `EUR/Gold 53.8%` · `USD 46.2%` | `EUR/Gold 53.8%` · `USD 46.2%` | Target: `54.3% EUR/Gold` / `45.7% USD` |
+| **EUR Liquidity Buffer (`IEGE`)** | €49,998.20 (`4.87%`) | €499,982 (`20.0 mos`) | Min: €500k (Alert ≤ €450k) · Next Sweep: `2027-01-01` |
+| **UCITS 5/10/40 & Sector Cap** | Max Issuer `O` (`2.18%`) | Max Sector `Insurance` (`3.63%`) | Caps: `10%` Single Issuer · `15%` Equity Sector |
+| **Overall Governance Verdict** | **`PASS`** | **`PASS`** | Updated `2026-12-10T09:52:33Z` |
 
 ![Red Line Daily Dashboard](output/red_line_dashboard.png)
 
