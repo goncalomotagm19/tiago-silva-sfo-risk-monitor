@@ -1,79 +1,87 @@
 {
-  "timestamp_utc": "2026-12-10T09:52:33Z",
-  "date": "2026-12-10",
+  "timestamp_utc": "2026-12-11T11:01:00Z",
+  "date": "2026-12-11",
   "mode": "LIVE_API_YFINANCE",
   "account_id": "DUR392190",
-  "usd_to_eur": 0.92,
-  "eur_to_usd": 1.086957,
-  "nav_demo_eur": 1026828.14,
-  "nav_mandate_eur": 10268281.4,
-  "securities_mv_eur": 956125.1,
+  "usd_to_eur": 0.9229,
+  "eur_to_usd": 1.083541,
+  "nav_demo_eur": 1024102.4,
+  "nav_mandate_eur": 10241023.97,
+  "securities_mv_eur": 953334.53,
   "cash_eur": 50081.47,
   "cash_usd": 22355.03,
-  "cash_usd_in_eur": 20566.63,
+  "cash_usd_in_eur": 20631.46,
   "accrued_interest_eur": 54.94,
-  "total_return_since_inception_pct": 2.6828,
+  "total_return_since_inception_pct": 2.4102,
   "hwm_demo_eur": 1026828.14,
-  "drawdown_pct": 0.0,
-  "headroom_to_red_line_pct": 15.0,
+  "drawdown_pct": -0.2655,
+  "headroom_to_red_line_pct": 14.7345,
   "weights_pct": {
-    "fixed_income_total": 55.28,
-    "us_treasuries": 10.56,
-    "eur_sovereigns": 4.91,
-    "us_ig_corp": 22.19,
-    "eur_ig_corp": 17.62,
-    "equities": 17.98,
-    "reits": 9.76,
-    "eur_liquidity_buffer": 4.87,
-    "gold": 5.22,
-    "legacy_satellite": 4.87,
-    "residual_cash": 2.02
+    "fixed_income_total": 55.58,
+    "us_treasuries": 10.65,
+    "eur_sovereigns": 4.93,
+    "us_ig_corp": 22.33,
+    "eur_ig_corp": 17.67,
+    "equities": 17.67,
+    "reits": 9.75,
+    "eur_liquidity_buffer": 4.88,
+    "gold": 5.2,
+    "legacy_satellite": 4.88,
+    "residual_cash": 2.03
   },
   "fx_exposure_pct": {
-    "eur_and_gold": 53.84,
-    "usd": 46.16
+    "eur_and_gold": 53.72,
+    "usd": 46.28
   },
   "concentration": {
     "max_direct_issuer_ticker": "O",
-    "max_direct_issuer_pct": 2.18,
+    "max_direct_issuer_pct": 2.17,
     "ucits_gt5_sum_pct": 0.0,
     "max_equity_sector_name": "Insurance",
-    "max_equity_sector_pct": 3.63,
+    "max_equity_sector_pct": 3.51,
     "sector_weights": {
-      "Consumer Staples": 3.41,
-      "Energy Integrated": 3.59,
-      "Healthcare Pharma": 1.76,
-      "Infrastructure": 1.84,
-      "Insurance": 3.63,
-      "Telecom / Cable": 1.88,
-      "Utilities (Gas)": 1.88
+      "Consumer Staples": 3.43,
+      "Energy Integrated": 3.5,
+      "Healthcare Pharma": 1.73,
+      "Infrastructure": 1.82,
+      "Insurance": 3.51,
+      "Telecom / Cable": 1.83,
+      "Utilities (Gas)": 1.85
     }
   },
   "income_and_liquidity": {
-    "proj_gross_demo_eur": 43021.21,
-    "proj_net_demo_eur": 30074.63,
-    "proj_net_mandate_eur": 300746.3,
-    "liquidity_buffer_demo_eur": 49998.2,
-    "liquidity_buffer_mandate_eur": 499982.01,
+    "proj_gross_demo_eur": 42896.15,
+    "proj_net_demo_eur": 29985.31,
+    "proj_net_mandate_eur": 299853.1,
+    "liquidity_buffer_demo_eur": 50008.26,
+    "liquidity_buffer_mandate_eur": 500082.59,
     "liquidity_buffer_months": 20.0,
     "next_sweep": {
       "next_sweep_date": "2027-01-01",
-      "calendar_days_remaining": 22,
-      "business_days_remaining": 16
+      "calendar_days_remaining": 21,
+      "business_days_remaining": 15
     }
   },
   "compliance": {
-    "overall": "PASS",
+    "overall": "PASS_WITH_NOTES",
     "red_line": "PASS",
     "asset_bands": "PASS",
     "sector_cap": "PASS",
     "ucits_5_10_40": "PASS",
     "zero_margin": "PASS",
     "credit_quality": "PASS",
-    "net_income_etf_proxy": "PASS",
+    "net_income_etf_proxy": "WARN",
     "liquidity_and_sweep": "PASS"
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "timestamp_utc": "2026-12-11T11:01:00Z",
+      "date": "2026-12-11",
+      "control": "NET_INCOME",
+      "severity": "WARN",
+      "message": "Projected 12M net income (ETF proxy TER basis) €299,853 vs. €300,000 target (direct bond ladder mandate yields €303,852/yr; residual USD cash €206,315 uninvested)."
+    }
+  ],
   "holdings_snapshot": [
     {
       "ticker": "IBTS",
@@ -81,10 +89,10 @@
       "currency": "USD",
       "sleeve": "US Treasuries 3-7Y",
       "quantity": 468.0,
-      "live_price": 126.300003,
-      "mv_eur": 54379.72929168001,
-      "weight_pct": 5.295893945540935,
-      "unrealized_pnl_eur": -179.36569871999382,
+      "live_price": 126.385002,
+      "mv_eur": 54587.856185834404,
+      "weight_pct": 5.330312313113854,
+      "unrealized_pnl_eur": -143.21856051359646,
       "price_source": "IBTS.SW"
     },
     {
@@ -93,10 +101,10 @@
       "currency": "USD",
       "sleeve": "US Treasuries 3-7Y",
       "quantity": 356.0,
-      "live_price": 165.169998,
-      "mv_eur": 54096.47774496,
-      "weight_pct": 5.268308847731905,
-      "unrealized_pnl_eur": -427.8433062400072,
+      "live_price": 165.75,
+      "mv_eur": 54457.560300000005,
+      "weight_pct": 5.317589377773679,
+      "unrealized_pnl_eur": -238.63089364400366,
       "price_source": "IDTM.L"
     },
     {
@@ -105,10 +113,10 @@
       "currency": "EUR",
       "sleeve": "EUR Sovereigns 3-7Y",
       "quantity": 469.0,
-      "live_price": 107.474998,
-      "mv_eur": 50405.774062,
-      "weight_pct": 4.908881253222641,
-      "unrealized_pnl_eur": 412.0202519999948,
+      "live_price": 107.599998,
+      "mv_eur": 50464.399062,
+      "weight_pct": 4.927671216439403,
+      "unrealized_pnl_eur": 470.6452519999948,
       "price_source": "EUNH.DE"
     },
     {
@@ -117,10 +125,10 @@
       "currency": "USD",
       "sleeve": "US IG Corporate 3-6Y",
       "quantity": 1249.0,
-      "live_price": 99.120003,
-      "mv_eur": 113896.81304724001,
-      "weight_pct": 11.092100870858369,
-      "unrealized_pnl_eur": -240.41856115998235,
+      "live_price": 99.273499,
+      "mv_eur": 114432.7707716479,
+      "weight_pct": 11.173957903592042,
+      "unrealized_pnl_eur": -64.24124073509302,
       "price_source": "SDIG.L"
     },
     {
@@ -129,10 +137,10 @@
       "currency": "USD",
       "sleeve": "US IG Corporate 3-6Y",
       "quantity": 1273.0,
-      "live_price": 97.290001,
-      "mv_eur": 113942.15757116,
-      "weight_pct": 11.09651685072475,
-      "unrealized_pnl_eur": -196.0041664399905,
+      "live_price": 97.269997,
+      "mv_eur": 114277.8213344449,
+      "weight_pct": 11.158827635603103,
+      "unrealized_pnl_eur": -220.12373906710127,
       "price_source": "LQDE.L"
     },
     {
@@ -141,10 +149,10 @@
       "currency": "EUR",
       "sleeve": "EUR IG Corporate",
       "quantity": 1536.0,
-      "live_price": 117.760002,
-      "mv_eur": 180879.363072,
-      "weight_pct": 17.615349253179623,
-      "unrealized_pnl_eur": 803.1467520000006,
+      "live_price": 117.839996,
+      "mv_eur": 181002.233856,
+      "weight_pct": 17.674232022215158,
+      "unrealized_pnl_eur": 926.0175359999994,
       "price_source": "IEAC.AS"
     },
     {
@@ -153,10 +161,10 @@
       "currency": "EUR",
       "sleeve": "Global Defensive Equities",
       "quantity": 597.0,
-      "live_price": 32.259998,
-      "mv_eur": 19259.218806,
-      "weight_pct": 1.8756029424763712,
-      "unrealized_pnl_eur": 1259.5971659999996,
+      "live_price": 31.76,
+      "mv_eur": 18960.72,
+      "weight_pct": 1.8514476724904063,
+      "unrealized_pnl_eur": 961.09836,
       "price_source": "NTGY.MC"
     },
     {
@@ -165,10 +173,10 @@
       "currency": "EUR",
       "sleeve": "Global Defensive Equities",
       "quantity": 395.0,
-      "live_price": 47.16,
-      "mv_eur": 18628.199999999997,
-      "weight_pct": 1.8141497370679143,
-      "unrealized_pnl_eur": 645.6353999999956,
+      "live_price": 45.869999,
+      "mv_eur": 18118.649605,
+      "weight_pct": 1.7692224577888636,
+      "unrealized_pnl_eur": 136.08500499999718,
       "price_source": "CS.PA"
     },
     {
@@ -177,10 +185,10 @@
       "currency": "EUR",
       "sleeve": "Global Defensive Equities",
       "quantity": 230.0,
-      "live_price": 81.0,
-      "mv_eur": 18630.0,
-      "weight_pct": 1.8143250341726658,
-      "unrealized_pnl_eur": 672.0599999999977,
+      "live_price": 77.559998,
+      "mv_eur": 17838.79954,
+      "weight_pct": 1.7418960824460212,
+      "unrealized_pnl_eur": -119.14046000000235,
       "price_source": "NN.AS"
     },
     {
@@ -189,10 +197,10 @@
       "currency": "EUR",
       "sleeve": "Global Defensive Equities",
       "quantity": 232.0,
-      "live_price": 80.190002,
-      "mv_eur": 18604.080464000002,
-      "weight_pct": 1.8118008010519497,
-      "unrealized_pnl_eur": 640.9352639999997,
+      "live_price": 76.400002,
+      "mv_eur": 17724.800464,
+      "weight_pct": 1.730764473312705,
+      "unrealized_pnl_eur": -238.34473600000274,
       "price_source": "TTE.PA"
     },
     {
@@ -201,10 +209,10 @@
       "currency": "EUR",
       "sleeve": "Global Defensive Equities",
       "quantity": 158.0,
-      "live_price": 119.349998,
-      "mv_eur": 18857.299684,
-      "weight_pct": 1.8364611322371174,
-      "unrealized_pnl_eur": 882.6429840000019,
+      "live_price": 117.800003,
+      "mv_eur": 18612.400474000002,
+      "weight_pct": 1.817435494909826,
+      "unrealized_pnl_eur": 637.7437740000023,
       "price_source": "DG.PA"
     },
     {
@@ -213,10 +221,10 @@
       "currency": "EUR",
       "sleeve": "Global Defensive Equities",
       "quantity": 501.0,
-      "live_price": 35.43,
-      "mv_eur": 17750.43,
-      "weight_pct": 1.7286661039360982,
-      "unrealized_pnl_eur": -243.42587999999887,
+      "live_price": 36.110001,
+      "mv_eur": 18091.110501,
+      "weight_pct": 1.7665333610666258,
+      "unrealized_pnl_eur": 97.25462100000004,
       "price_source": "AD.AS"
     },
     {
@@ -225,10 +233,10 @@
       "currency": "USD",
       "sleeve": "Global Defensive Equities",
       "quantity": 771.1598,
-      "live_price": 27.17,
-      "mv_eur": 19276.218824720003,
-      "weight_pct": 1.8772585280665537,
-      "unrealized_pnl_eur": 1167.0711129189513,
+      "live_price": 26.280001,
+      "mv_eur": 18703.565522860983,
+      "weight_pct": 1.8263374415408682,
+      "unrealized_pnl_eur": 537.3346280553415,
       "price_source": "CMCSA"
     },
     {
@@ -237,10 +245,10 @@
       "currency": "USD",
       "sleeve": "Global Defensive Equities",
       "quantity": 137.7861,
-      "live_price": 136.460007,
-      "mv_eur": 17298.108796862485,
-      "weight_pct": 1.684615772087494,
-      "unrealized_pnl_eur": -808.4012007798483,
+      "live_price": 134.169998,
+      "mv_eur": 17061.431506721718,
+      "weight_pct": 1.6659888259767774,
+      "unrealized_pnl_eur": -1102.1533593914464,
       "price_source": "PEP"
     },
     {
@@ -249,10 +257,10 @@
       "currency": "USD",
       "sleeve": "Global Defensive Equities",
       "quantity": 315.0,
-      "live_price": 62.349998,
-      "mv_eur": 18069.029420400002,
-      "weight_pct": 1.7596936350313543,
-      "unrealized_pnl_eur": 166.63355100000263,
+      "live_price": 61.0,
+      "mv_eur": 17733.5235,
+      "weight_pct": 1.7316162471218877,
+      "unrealized_pnl_eur": -225.303834640501,
       "price_source": "BMY"
     },
     {
@@ -261,10 +269,10 @@
       "currency": "USD",
       "sleeve": "Global Defensive Equities",
       "quantity": 93.6251,
-      "live_price": 212.369995,
-      "mv_eur": 18292.50905736454,
-      "weight_pct": 1.7814577091039567,
-      "unrealized_pnl_eur": 185.99822269277502,
+      "live_price": 210.080002,
+      "mv_eur": 18152.299707096412,
+      "weight_pct": 1.7725082719987393,
+      "unrealized_pnl_eur": -11.285998684645165,
       "price_source": "CVX"
     },
     {
@@ -273,10 +281,10 @@
       "currency": "EUR",
       "sleeve": "Listed Institutional REITs",
       "quantity": 525.0,
-      "live_price": 38.860001,
-      "mv_eur": 20401.500525,
-      "weight_pct": 1.9868466525600794,
-      "unrealized_pnl_eur": 423.13687500000015,
+      "live_price": 38.84,
+      "mv_eur": 20391.0,
+      "weight_pct": 1.9911094879177516,
+      "unrealized_pnl_eur": 412.6363500000007,
       "price_source": "LI.PA"
     },
     {
@@ -285,10 +293,10 @@
       "currency": "EUR",
       "sleeve": "Listed Institutional REITs",
       "quantity": 263.0,
-      "live_price": 66.800003,
-      "mv_eur": 17568.400789,
-      "weight_pct": 1.7109387741203173,
-      "unrealized_pnl_eur": 74.57443899999635,
+      "live_price": 66.449997,
+      "mv_eur": 17476.349211,
+      "weight_pct": 1.7065040816137518,
+      "unrealized_pnl_eur": -17.477139000002353,
       "price_source": "AED.BR"
     },
     {
@@ -297,10 +305,10 @@
       "currency": "EUR",
       "sleeve": "Listed Institutional REITs",
       "quantity": 902.0,
-      "live_price": 20.059999,
-      "mv_eur": 18094.119098000003,
-      "weight_pct": 1.7621370504993632,
-      "unrealized_pnl_eur": 586.8493180000041,
+      "live_price": 20.0,
+      "mv_eur": 18040.0,
+      "weight_pct": 1.7615426002666,
+      "unrealized_pnl_eur": 532.7302200000013,
       "price_source": "WDP.BR"
     },
     {
@@ -309,10 +317,10 @@
       "currency": "USD",
       "sleeve": "Listed Institutional REITs",
       "quantity": 411.0,
-      "live_price": 59.299999,
-      "mv_eur": 22422.51562188,
-      "weight_pct": 2.1836678165273513,
-      "unrealized_pnl_eur": -207.09821459999876,
+      "live_price": 58.59,
+      "mv_eur": 22223.884221000004,
+      "weight_pct": 2.170084190614424,
+      "unrealized_pnl_eur": -477.06209387759736,
       "price_source": "O"
     },
     {
@@ -321,10 +329,10 @@
       "currency": "USD",
       "sleeve": "Listed Institutional REITs",
       "quantity": 584.0,
-      "live_price": 40.450001,
-      "mv_eur": 21732.976537280003,
-      "weight_pct": 2.1165154803367834,
-      "unrealized_pnl_eur": -889.1994745600023,
+      "live_price": 40.279999,
+      "mv_eur": 21709.856069026402,
+      "weight_pct": 2.119891148073525,
+      "unrealized_pnl_eur": -983.628975894404,
       "price_source": "NNN"
     },
     {
@@ -333,10 +341,10 @@
       "currency": "EUR",
       "sleeve": "EUR Liquidity Buffer",
       "quantity": 503.0,
-      "live_price": 99.400002,
-      "mv_eur": 49998.201006,
-      "weight_pct": 4.8691888217274695,
-      "unrealized_pnl_eur": 5.388136000001396,
+      "live_price": 99.419998,
+      "mv_eur": 50008.258994,
+      "weight_pct": 4.883130741856782,
+      "unrealized_pnl_eur": 15.446124000001873,
       "price_source": "IEGE.MI"
     },
     {
@@ -345,10 +353,10 @@
       "currency": "EUR",
       "sleeve": "Physical Gold ETC",
       "quantity": 161.0,
-      "live_price": 333.179993,
-      "mv_eur": 53641.97887300001,
-      "weight_pct": 5.224046438639031,
-      "unrealized_pnl_eur": 3646.6134530000127,
+      "live_price": 330.839996,
+      "mv_eur": 53265.239356,
+      "weight_pct": 5.201163427881989,
+      "unrealized_pnl_eur": 3269.8739360000036,
       "price_source": "SGLD.MI"
     }
   ]
