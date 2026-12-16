@@ -6,18 +6,18 @@ Automated daily portfolio surveillance engine (**Deliverable 4 / Appendix C**) m
 
 ---
 
-## Live Portfolio Telemetry (`2026-12-15` · `LIVE_API_YFINANCE`)
+## Live Portfolio Telemetry (`2026-12-16` · `LIVE_API_YFINANCE`)
 
 | Metric | Demo Account (`1:10`) | Mandate Equivalent (`€10M`) | IPS Benchmark / Rule |
 | :--- | :---: | :---: | :--- |
-| **Net Asset Value (NAV)** | **€1,025,030.83** | **€10,250,308.27** | Initial: €1,000,000 / €10,000,000 (`+2.50%`) |
-| **High-Water Mark (HWM)** | €1,027,163.04 | €10,271,630.40 | Cash-flow adjusted peak |
-| **Peak-to-Trough Drawdown** | **`-0.21%`** | **`-0.21%`** | **Red Line Cap: −15.0%** (Headroom: `+14.79 pp`) |
+| **Net Asset Value (NAV)** | **€1,031,190.11** | **€10,311,901.09** | Initial: €1,000,000 / €10,000,000 (`+3.12%`) |
+| **High-Water Mark (HWM)** | €1,031,190.11 | €10,311,901.10 | Cash-flow adjusted peak |
+| **Peak-to-Trough Drawdown** | **`0.00%`** | **`0.00%`** | **Red Line Cap: −15.0%** (Headroom: `+15.00 pp`) |
 | **Cash Balances (Zero Margin)** | `EUR +€50,081.47` · `USD +$22,355.03` | `EUR +€500,815` · `USD +$223,550` | Status: **`PASS`** (Zero Leverage / Shorting) |
-| **FX Exposure (`EUR/USD = 1.0750`)** | `EUR/Gold 53.6%` · `USD 46.4%` | `EUR/Gold 53.6%` · `USD 46.4%` | Target: `54.3% EUR/Gold` / `45.7% USD` |
-| **EUR Liquidity Buffer (`IEGE`)** | €50,028.38 (`4.88%`) | €500,284 (`20.0 mos`) | Min: €500k (Alert ≤ €450k) · Next Sweep: `2027-01-01` |
-| **UCITS 5/10/40 & Sector Cap** | Max Issuer `O` (`2.21%`) | Max Sector `Insurance` (`3.51%`) | Caps: `10%` Single Issuer · `15%` Equity Sector |
-| **Overall Governance Verdict** | **`PASS`** | **`PASS`** | Updated `2026-12-15T15:34:34Z` |
+| **FX Exposure (`EUR/USD = 1.0722`)** | `EUR/Gold 53.2%` · `USD 46.8%` | `EUR/Gold 53.2%` · `USD 46.8%` | Target: `54.3% EUR/Gold` / `45.7% USD` |
+| **EUR Liquidity Buffer (`IEGE`)** | €50,028.38 (`4.85%`) | €500,284 (`20.0 mos`) | Min: €500k (Alert ≤ €450k) · Next Sweep: `2027-01-01` |
+| **UCITS 5/10/40 & Sector Cap** | Max Issuer `O` (`2.24%`) | Max Sector `Consumer Staples` (`3.51%`) | Caps: `10%` Single Issuer · `15%` Equity Sector |
+| **Overall Governance Verdict** | **`PASS`** | **`PASS`** | Updated `2026-12-16T09:34:09Z` |
 
 ![Red Line Daily Dashboard](output/red_line_dashboard.png)
 

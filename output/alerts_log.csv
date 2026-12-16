@@ -93,3 +93,9 @@ timestamp_utc,date,control,severity,message
 2026-12-09T05:59:27Z,2026-12-09,DATA_FEED,INFO,PRICE_STALE: IEGE (EUR) fell back to last known price 99.2860
 2026-12-09T05:59:27Z,2026-12-09,DATA_FEED,INFO,PRICE_STALE: SGLD (EUR) fell back to last known price 303.2800
 2026-12-11T11:01:00Z,2026-12-11,NET_INCOME,WARN,"Projected 12M net income (ETF proxy TER basis) €299,853 vs. €300,000 target (direct bond ladder mandate yields €303,852/yr; residual USD cash €206,315 uninvested)."
+2026-12-16T09:34:09Z,2026-12-16,DATA_FEED,INFO,PRICE_STALE: CMCSA (USD) fell back to last known price 25.7300
+2026-12-16T09:34:09Z,2026-12-16,DATA_FEED,INFO,PRICE_STALE: PEP (USD) fell back to last known price 143.9300
+2026-12-16T09:34:09Z,2026-12-16,DATA_FEED,INFO,PRICE_STALE: BMY (USD) fell back to last known price 61.5600
+2026-12-16T09:34:09Z,2026-12-16,DATA_FEED,INFO,PRICE_STALE: CVX (USD) fell back to last known price 210.9500
+2026-12-16T09:34:09Z,2026-12-16,DATA_FEED,INFO,PRICE_STALE: O (USD) fell back to last known price 60.2500
+2026-12-16T09:34:09Z,2026-12-16,DATA_FEED,INFO,PRICE_STALE: NNN (USD) fell back to last known price 41.9900
