@@ -6,18 +6,18 @@ Automated daily portfolio surveillance engine (**Deliverable 4 / Appendix C**) m
 
 ---
 
-## Live Portfolio Telemetry (`2026-12-16` · `LIVE_API_YFINANCE`)
+## Live Portfolio Telemetry (`2026-12-17` · `LIVE_API_YFINANCE`)
 
 | Metric | Demo Account (`1:10`) | Mandate Equivalent (`€10M`) | IPS Benchmark / Rule |
 | :--- | :---: | :---: | :--- |
-| **Net Asset Value (NAV)** | **€1,031,190.11** | **€10,311,901.09** | Initial: €1,000,000 / €10,000,000 (`+3.12%`) |
+| **Net Asset Value (NAV)** | **€1,024,138.23** | **€10,241,382.25** | Initial: €1,000,000 / €10,000,000 (`+2.41%`) |
 | **High-Water Mark (HWM)** | €1,031,190.11 | €10,311,901.10 | Cash-flow adjusted peak |
-| **Peak-to-Trough Drawdown** | **`0.00%`** | **`0.00%`** | **Red Line Cap: −15.0%** (Headroom: `+15.00 pp`) |
+| **Peak-to-Trough Drawdown** | **`-0.68%`** | **`-0.68%`** | **Red Line Cap: −15.0%** (Headroom: `+14.32 pp`) |
 | **Cash Balances (Zero Margin)** | `EUR +€50,081.47` · `USD +$22,355.03` | `EUR +€500,815` · `USD +$223,550` | Status: **`PASS`** (Zero Leverage / Shorting) |
-| **FX Exposure (`EUR/USD = 1.0722`)** | `EUR/Gold 53.2%` · `USD 46.8%` | `EUR/Gold 53.2%` · `USD 46.8%` | Target: `54.3% EUR/Gold` / `45.7% USD` |
-| **EUR Liquidity Buffer (`IEGE`)** | €50,028.38 (`4.85%`) | €500,284 (`20.0 mos`) | Min: €500k (Alert ≤ €450k) · Next Sweep: `2027-01-01` |
-| **UCITS 5/10/40 & Sector Cap** | Max Issuer `O` (`2.24%`) | Max Sector `Consumer Staples` (`3.51%`) | Caps: `10%` Single Issuer · `15%` Equity Sector |
-| **Overall Governance Verdict** | **`PASS`** | **`PASS`** | Updated `2026-12-16T09:34:09Z` |
+| **FX Exposure (`EUR/USD = 1.0679`)** | `EUR/Gold 52.8%` · `USD 47.2%` | `EUR/Gold 52.8%` · `USD 47.2%` | Target: `54.3% EUR/Gold` / `45.7% USD` |
+| **EUR Liquidity Buffer (`IEGE`)** | €49,940.86 (`4.88%`) | €499,409 (`20.0 mos`) | Min: €500k (Alert ≤ €450k) · Next Sweep: `2027-01-01` |
+| **UCITS 5/10/40 & Sector Cap** | Max Issuer `O` (`2.26%`) | Max Sector `Consumer Staples` (`3.56%`) | Caps: `10%` Single Issuer · `15%` Equity Sector |
+| **Overall Governance Verdict** | **`PASS`** | **`PASS`** | Updated `2026-12-17T01:52:17Z` |
 
 ![Red Line Daily Dashboard](output/red_line_dashboard.png)
 
