@@ -6,18 +6,18 @@ Automated daily portfolio surveillance engine (**Deliverable 4 / Appendix C**) m
 
 ---
 
-## Live Portfolio Telemetry (`2026-12-19` · `LIVE_API_YFINANCE`)
+## Live Portfolio Telemetry (`2026-12-22` · `LIVE_API_YFINANCE`)
 
 | Metric | Demo Account (`1:10`) | Mandate Equivalent (`€10M`) | IPS Benchmark / Rule |
 | :--- | :---: | :---: | :--- |
-| **Net Asset Value (NAV)** | **€1,017,132.83** | **€10,171,328.29** | Initial: €1,000,000 / €10,000,000 (`+1.71%`) |
+| **Net Asset Value (NAV)** | **€1,019,294.01** | **€10,192,940.14** | Initial: €1,000,000 / €10,000,000 (`+1.93%`) |
 | **High-Water Mark (HWM)** | €1,031,190.11 | €10,311,901.10 | Cash-flow adjusted peak |
-| **Peak-to-Trough Drawdown** | **`-1.36%`** | **`-1.36%`** | **Red Line Cap: −15.0%** (Headroom: `+13.64 pp`) |
+| **Peak-to-Trough Drawdown** | **`-1.15%`** | **`-1.15%`** | **Red Line Cap: −15.0%** (Headroom: `+13.85 pp`) |
 | **Cash Balances (Zero Margin)** | `EUR +€50,081.47` · `USD +$22,355.03` | `EUR +€500,815` · `USD +$223,550` | Status: **`PASS`** (Zero Leverage / Shorting) |
-| **FX Exposure (`EUR/USD = 1.0731`)** | `EUR/Gold 53.1%` · `USD 46.9%` | `EUR/Gold 53.1%` · `USD 46.9%` | Target: `54.3% EUR/Gold` / `45.7% USD` |
-| **EUR Liquidity Buffer (`IEGE`)** | €49,940.86 (`4.91%`) | €499,409 (`20.0 mos`) | Min: €500k (Alert ≤ €450k) · Next Sweep: `2027-01-01` |
-| **UCITS 5/10/40 & Sector Cap** | Max Issuer `O` (`2.19%`) | Max Sector `Consumer Staples` (`3.52%`) | Caps: `10%` Single Issuer · `15%` Equity Sector |
-| **Overall Governance Verdict** | **`PASS_WITH_NOTES`** | **`PASS_WITH_NOTES`** | Updated `2026-12-19T00:47:57Z` |
+| **FX Exposure (`EUR/USD = 1.0692`)** | `EUR/Gold 53.0%` · `USD 47.0%` | `EUR/Gold 53.0%` · `USD 47.0%` | Target: `54.3% EUR/Gold` / `45.7% USD` |
+| **EUR Liquidity Buffer (`IEGE`)** | €49,940.86 (`4.90%`) | €499,409 (`20.0 mos`) | Min: €500k (Alert ≤ €450k) · Next Sweep: `2027-01-01` |
+| **UCITS 5/10/40 & Sector Cap** | Max Issuer `O` (`2.20%`) | Max Sector `Energy Integrated` (`3.51%`) | Caps: `10%` Single Issuer · `15%` Equity Sector |
+| **Overall Governance Verdict** | **`PASS_WITH_NOTES`** | **`PASS_WITH_NOTES`** | Updated `2026-12-22T02:48:29Z` |
 
 ![Red Line Daily Dashboard](output/red_line_dashboard.png)
 
